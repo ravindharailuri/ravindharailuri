@@ -56,7 +56,11 @@
 | 🐳 **Containerization** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 | ☸️ **Container Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) |
 | 📦 **Kubernetes Packaging** | ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) |
-
+| 🌐 **Networking Fundamentals** | ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge) ![DNS](https://img.shields.io/badge/DNS-4285F4?style=for-the-badge) ![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-009688?style=for-the-badge) ![TLS](https://img.shields.io/badge/TLS-2E7D32?style=for-the-badge) ![SSH](https://img.shields.io/badge/SSH-333333?style=for-the-badge&logo=openssh&logoColor=white) |
+| 🗄️ **Database Fundamentals** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
+| 🔍 **API Testing & Troubleshooting** | ![curl](https://img.shields.io/badge/curl-073551?style=for-the-badge&logo=curl&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+| 🤝 **Collaboration & Work Tracking** | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) |
+| 📄 **Configuration Formats** | ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white) |
 ---
 
 ## 📬 Connect With Me
