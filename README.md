@@ -66,7 +66,6 @@
 | 🔍 **API Testing & Troubleshooting** | ![curl](https://img.shields.io/badge/curl-073551?style=for-the-badge&logo=curl&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
 | 🤝 **Collaboration & Work Tracking** | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) |
 | 📄 **Configuration Formats** | ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white) |
----
 
 ## 📜 Certifications
 
@@ -74,8 +73,6 @@
   <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/terraform-associate-003.png" alt="HashiCorp Certified: Terraform Associate (003)" width="150" />
   <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect - Associate" width="150" />
 </p>
-
----
 
 ## 📬 Connect With Me
 
@@ -101,8 +98,6 @@
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com/?user=RavindharAiluri&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
 
 ---
 
