@@ -70,8 +70,8 @@
 ## 📜 Certifications
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/terraform-associate-003.png" alt="HashiCorp Certified: Terraform Associate (003)" width="150" />
-  <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect - Associate" width="150" />
+  <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/terraform-associate-003.png" alt="HashiCorp Certified: Terraform Associate (003)" width="100" />
+  <img src="https://raw.githubusercontent.com/RavindharAiluri/github-assets/main/aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect - Associate" width="100" />
 </p>
 
 ## 📬 Connect With Me
