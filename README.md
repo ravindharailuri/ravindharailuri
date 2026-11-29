@@ -68,6 +68,13 @@
 | 📄 **Configuration Formats** | ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white) |
 ---
 
+## 📜 Certifications
+
+![HashiCorp Certified Terraform Associate](https://img.shields.io/badge/HashiCorp_Certified-Terraform_Associate_(003)-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS Certified Solutions Architect Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
+---
+
 ## 📬 Connect With Me
 
 <p align="left">
