@@ -70,8 +70,10 @@
 
 ## 📜 Certifications
 
-![HashiCorp Certified Terraform Associate](https://img.shields.io/badge/HashiCorp_Certified-Terraform_Associate_(003)-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS Certified Solutions Architect Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+<p align="left">
+  <img src="./terraform-associate-003.png" alt="HashiCorp Certified: Terraform Associate (003)" width="150" />
+  <img src="./aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect - Associate" width="150" />
+</p>
 
 ---
 
