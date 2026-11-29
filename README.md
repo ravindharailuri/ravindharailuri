@@ -71,8 +71,8 @@
 ## 📜 Certifications
 
 <p align="left">
-  <img src="./terraform-associate-003.png" alt="HashiCorp Certified: Terraform Associate (003)" width="150" />
-  <img src="./aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect - Associate" width="150" />
+  <img src="https://raw.githubusercontent.com/RavindharAiluri/RavindharAiluri/main/terraform-associate-003.png" alt="HashiCorp Certified Terraform Associate (003)" width="150" />
+  <img src="https://raw.githubusercontent.com/RavindharAiluri/RavindharAiluri/main/aws-solutions-architect-associate.png" alt="AWS Certified Solutions Architect Associate" width="150" />
 </p>
 
 ---
