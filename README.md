@@ -54,7 +54,7 @@
 | 📦 **Artifact Management** | ![JFrog Artifactory](https://img.shields.io/badge/JFrog_Artifactory-41BF47?style=for-the-badge&logo=jfrog&logoColor=white) ![Sonatype Nexus](https://img.shields.io/badge/Sonatype_Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white) |
 | 🔄 **CI/CD Automation** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
 | ⚙️ **Configuration Management** | ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white) ![Puppet](https://img.shields.io/badge/Puppet-FFAE1A?style=for-the-badge&logo=puppet&logoColor=black) |
-| 🏗️ **Infrastructure as Code (IaC)** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) | <img src="https://img.shields.io/badge/AIOps-008B8B?style=for-the-badge" alt="AIOps" width="120" /> |
+| 🏗️ **Infrastructure as Code (IaC)** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) | 
 | 🐳 **Containerization** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 | ☸️ **Container Orchestration** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) |
 | 📦 **Kubernetes Packaging** | ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) |
