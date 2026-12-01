@@ -22,6 +22,11 @@
        alt="Coder GIF" width="500" height="300" />
 </p>
 
+<!-- AIOps -->
+<p align="center">
+  <img src="https://img.shields.io/badge/AIOps-008B8B?style=for-the-badge"
+       alt="AIOps" width="150" />
+  
 <!-- DevOps Workflow and Responsibilities -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/ravindharailuri/github-assets/main/devops-workflow.gif"
