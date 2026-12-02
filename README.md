@@ -21,11 +21,6 @@
   <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"
        alt="Coder GIF" width="500" height="300" />
 </p>
-
-<!-- AIOps -->
-<p align="center">
-  <img src="https://img.shields.io/badge/AIOps-008B8B?style=for-the-badge"
-       alt="AIOps" width="150" />
   
 <!-- DevOps Workflow and Responsibilities -->
 <p align="center">
