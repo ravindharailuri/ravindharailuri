@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Ravindhar Ailuri 👋</h1>
+<h1 align="center">Hi there, I'm Ravindhar Reddy Ailuri 👋</h1>
 
 <h3 align="center">
   DevOps | DevSecOps | Platform Engineering | SRE
